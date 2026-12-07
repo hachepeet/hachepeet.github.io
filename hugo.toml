@@ -1,0 +1,59 @@
+
+baseURL = "https://hachepeet.github.io/"
+locale = "en-US"
+title = "CSC_5IG01_HP Blog"
+theme = "PaperMod"
+
+[params]
+  env = "development"
+  description = "CSC_5IG01 blog"
+  author = "Henri-Pierre Gawel"
+  defaultTheme = "light"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  disableSpecial1stPost = false
+  hideSummary = false
+  ShowAllPagesInArchive = true
+  ShowPageNums = true
+  ShowFullTextinRSS = true
+
+[params.homeInfoParams]
+  Title = "Welcome to this blog"
+  Content = "Homework and Labs for CSC_5IG01"
+
+[[menu.main]]
+  identifier = "home"
+  name = "Home"
+  url = "/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "archives"
+  name = "Archives"
+  url = "/archives/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "search"
+  name = "Search"
+  url = "/search/"
+  weight = 30
+
+[[menu.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 40
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
